@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Performance Analysis</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Performance Analysis</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="input.html">Detect Profile</a>
+    </nav>
+</header>
+
+<section class="analysis-section">
+
+    <h2>Cross Validation Accuracy Comparison</h2>
+
+    <table>
+        <tr>
+            <th>Model</th>
+            <th>4-Fold</th>
+            <th>10-Fold</th>
+            <th>12-Fold</th>
+        </tr>
+        <tr>
+            <td>Random Forest</td>
+            <td>89%</td>
+            <td>91%</td>
+            <td>92%</td>
+        </tr>
+        <tr>
+            <td>DCNN (Linear)</td>
+            <td>90%</td>
+            <td>92%</td>
+            <td>93%</td>
+        </tr>
+        <tr>
+            <td>DCNN (Sigmoid)</td>
+            <td>93%</td>
+            <td>94%</td>
+            <td>95%</td>
+        </tr>
+        <tr>
+            <td>DCNN (Tan h)</td>
+            <td>91%</td>
+            <td>92%</td>
+            <td>93%</td>
+        </tr>
+    </table>
+
+    <div class="analysis-note">
+        <p>
+            The highest accuracy (95%) was achieved using 
+            Deep Convolutional Neural Network with Sigmoid 
+            activation function and 12-fold cross validation.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>Research Based Web Interface Implementation | TA Assignment</p>
+</footer>
+
+</body>
+</html>

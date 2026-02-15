@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Detect Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Fake Profile Detection</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="analysis.html">Performance Analysis</a>
+    </nav>
+</header>
+
+<section class="form-section">
+    <h2>Enter Twitter Profile Details</h2>
+
+    <form action="result.html">
+
+        <div class="form-group">
+            <label>Username</label>
+            <input type="text" placeholder="Enter username" required>
+        </div>
+
+        <div class="form-group">
+            <label>Followers Count</label>
+            <input type="number" placeholder="Enter followers count" required>
+        </div>
+
+        <div class="form-group">
+            <label>Friends Count</label>
+            <input type="number" placeholder="Enter friends count" required>
+        </div>
+
+        <div class="form-group">
+            <label>Tweets Count</label>
+            <input type="number" placeholder="Enter tweets count" required>
+        </div>
+
+        <div class="form-group">
+            <label>Account Creation Date</label>
+            <input type="date" required>
+        </div>
+
+        <div class="form-group">
+            <label>Location</label>
+            <input type="text" placeholder="Enter location">
+        </div>
+
+        <div class="form-group">
+            <label>Select Model</label>
+            <select required>
+                <option value="">Choose Model</option>
+                <option>Random Forest</option>
+                <option>Deep CNN (Sigmoid)</option>
+                <option>Deep CNN (Tan h)</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn">Analyze Profile</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>Machine Learning Based Fake Profile Detection System</p>
+</footer>
+
+</body>
+</html>
